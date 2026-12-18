@@ -1,0 +1,29 @@
+# Packages and native builds, installed per machine
+/elpa/
+/eln-cache/
+/tree-sitter/
+/eat-terminfo/
+*.elc
+*.eln
+
+# Local state
+/custom.el
+/.cache/
+/auto-save-list/
+/backups/
+/transient/
+/projects
+/tramp
+/url/
+/server/
+/eshell/
+/bookmarks
+/network-security.data
+/.org-id-locations
+/.lsp-session-v1
+
+# Editor and OS files
+*~
+\#*\#
+.\#*
+.DS_Store

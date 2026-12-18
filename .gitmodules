@@ -1,0 +1,6 @@
+[submodule "nano-emacs"]
+	path = nano-emacs
+	url = https://github.com/rougier/nano-emacs.git
+[submodule "lisp/nano-tools"]
+	path = lisp/nano-tools
+	url = https://github.com/rougier/nano-tools.git
