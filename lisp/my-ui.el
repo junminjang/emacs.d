@@ -1,6 +1,6 @@
 ;;; my-ui.el --- Modus colors with Nano layout and header -*- lexical-binding: t -*-
 
-(defcustom my/theme 'modus-operandi-tinted
+(defcustom my/theme 'modus-vivendi-tritanopia
   "Modus theme to use at startup.  Use `modus-themes-toggle' to switch live."
   :type '(choice (const modus-operandi-tinted) (const modus-vivendi-tinted)
                  (const modus-operandi) (const modus-vivendi))

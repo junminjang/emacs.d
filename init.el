@@ -14,6 +14,9 @@
 (dolist (directory '("nano-emacs" "lisp/nano-tools" "lisp"))
   (add-to-list 'load-path (expand-file-name directory user-emacs-directory)))
 
+;; Nano files lack the cookie
+(setq warning-inhibit-types '((files missing-lexbind-cookie)))
+
 ;; load order matters
 (require 'my-packages)
 (require 'my-remote)
@@ -26,5 +29,7 @@
 (require 'my-latex)
 (require 'my-git)
 (require 'my-windows)
+(require 'my-org)
+(require 'my-browser)
 
 ;;; init.el ends here
